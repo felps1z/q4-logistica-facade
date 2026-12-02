@@ -45,8 +45,3 @@
 - **Padrao Facade vs logica inline**: extrair a orquestracao para
   `LojaFacade`, cliente so chama `processarPedido`.
 - **Minimo**: sem classes extras, como a questao pede.
-
-## Ajustes humanos sobre a saida da IA
-
-Solucao produzida com auxilio de IA e verificada por execucao real
-(`javac` + `java`). Nenhum ajuste adicional pendente.
